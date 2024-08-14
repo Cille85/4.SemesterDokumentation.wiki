@@ -1,0 +1,2 @@
+## Tirsdag d.13/8 2024
+I dag har vi arbejdet med projektplanlægning og forventningsafstemt. Vi er kommet i guild grupper og har snakket om læringsmål. Det er ret forvirrende for alle. Jeg har lavet en github repo med en page og en wiki. Jeg har opstartet litteratur søgning.
