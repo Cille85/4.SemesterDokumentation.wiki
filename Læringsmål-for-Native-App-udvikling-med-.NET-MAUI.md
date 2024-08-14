@@ -25,6 +25,6 @@ formidle centrale resultater fra native app udviklingsprojekter med .NET MAUI, b
 
 Jeg kan:
 
-selvstændigt sætte sig ind i nye teknologier og metoder inden for native app udvikling med .NET MAUI.
+selvstændigt sætte mig ind i nye teknologier og metoder inden for native app udvikling med .NET MAUI.
  
 perspektivere og relatere native app udvikling med .NET MAUI til uddannelsens øvrige emneområder, såsom UI/UX design, backend-udvikling, og it-sikkerhed.
